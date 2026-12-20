@@ -1,0 +1,51 @@
+:root{
+  --mauve:#508991;
+  --almond:#172A3A;
+  --header:#004346;
+  --vibrant:#75DDDD;
+}
+
+
+
+body{
+font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+background-image: url("bgblacksmoke.gif");
+text-align: center;
+margin:auto
+
+
+}
+h1{
+  background-color: var(--header);
+  color:white
+}
+p{
+  color: white;
+}
+img{
+  color: white;
+  width: 400px;
+  border-radius: 15px;
+}
+ol{
+  color: white;
+  max-width: 600px;
+  margin: 0 auto 1em auto;
+  text-align: left;
+}
+table{
+  margin: 0 auto 1em auto;
+  color: white;
+}
+th,td{
+  border: 2px solid;
+  color: white;
+  border-color: var(--mauve);
+}
+h2, h3{
+  color: white;
+}
+
+a {
+  color: var(--vibrant);
+}
