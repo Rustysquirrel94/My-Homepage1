@@ -27,6 +27,7 @@ img{
   color: white;
   width: 400px;
   border-radius: 15px;
+   box-shadow: 0 6px 6px whitesmoke;
 }
 ol{
   color: white;
